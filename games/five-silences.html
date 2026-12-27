@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><title>五つの静寂</title>
 <meta name="description" content="短編ホラー・ヒューマンドラマ集『五つの静寂』。サウンドノベル形式で、クリックして文章を読み進める全5話。実家の鈴、壁の向こうの声、既読のつかないメッセージ、パチンコ店の怪音、耳鳴りを描く。音が出る。">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#eee8dc;--line:#6b5b45}
@@ -10,7 +10,7 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:'Shippori 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-#app{position:absolute;left:50%;top:50%;width:800px;height:450px;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center;overflow:hidden;cursor:pointer;user-select:none;background:#000}
+#app{position:fixed;left:50%;top:50%;width:800px;height:450px;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center;overflow:hidden;cursor:pointer;user-select:none;background:#000}
 .bg,#spr{position:absolute;transition:opacity 1s}
 .nt .bg,.nt #spr{transition:none!important}
 .bg{inset:0;width:100%;height:100%;object-fit:cover;opacity:0}.bg.on{opacity:1}
